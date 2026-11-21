@@ -6,12 +6,12 @@ author:
   - AlexBromum
 license: MIT
 homepage: "https://github.com/AlexBromum/Blindness"
-version: 1.0.0
+version: 1.0.1
 dependencies:
   bn: ">=v0.12.0"
 source:
   type: github_archive
-  url: "https://github.com/AlexBromum/Blindness/archive/refs/heads/main.zip"
+  url: "https://github.com/AlexBromum/Blindness/archive/refs/tags/v1.0.1.zip"
   commit_sha: 1e61a470f22083650d2f2b4842edcbc4a13c1616
 categories:
   - qol
@@ -19,3 +19,10 @@ categories:
 icon_url: "https://ibb.co/G44zz7wX"
 autoupdate:
   type: tag
+last_updated: "2026-11-21T06:45:13.376Z"
+previous_releases:
+  - version: 1.0.0
+    source:
+      type: github_archive
+      url: "https://github.com/AlexBromum/Blindness/archive/refs/heads/main.zip"
+      commit_sha: 1e61a470f22083650d2f2b4842edcbc4a13c1616
