@@ -9,7 +9,7 @@
   ],
   "license": "ALL-RIGHTS-RESERVED",
   "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/nocts_cata_mod_BN",
-  "version": "2026.11.10-46982a6",
+  "version": "2026.12.4-8457e23",
   "previous_releases": [
     {
       "version": "0.0.0",
@@ -480,6 +480,16 @@
         "extract_path": "nocts_cata_mod_BN"
       },
       "released_at": "2026-11-08T05:40:00.547Z"
+    },
+    {
+      "version": "2026.11.10-46982a6",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
+        "commit_sha": "46982a63da25b064c8d0fdee9b68c23dccc1f671",
+        "extract_path": "nocts_cata_mod_BN"
+      },
+      "released_at": "2026-11-10T06:55:43.910Z"
     }
   ],
   "dependencies": {
@@ -488,7 +498,7 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-    "commit_sha": "46982a63da25b064c8d0fdee9b68c23dccc1f671",
+    "commit_sha": "8457e231057e14b99769336ba04689914800bd81",
     "extract_path": "nocts_cata_mod_BN"
   },
   "categories": [
@@ -500,5 +510,5 @@
     "type": "commit",
     "branch": "master"
   },
-  "last_updated": "2026-11-10T06:55:43.910Z"
+  "last_updated": "2026-12-04T00:47:08.917Z"
 }
