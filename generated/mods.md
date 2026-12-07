@@ -240,8 +240,8 @@ Stuff from the Core Region, all the wa | |
 roughly half, instead of one-sixth. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
-[Filthy Clothing](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.0.11.zip)
-| Wishduck,UNOwenWasMe | 13.0.11 | Filthy clothing restoration mod. | |
+[Filthy Clothing](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip)
+| Wishduck,UNOwenWasMe | 13.1.0 | Filthy clothing restoration mod. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [FinalFantasyMod](https://github.com/Baratan-creates/BN-FinalFantasyMod/archive/refs/heads/main.zip)
@@ -988,7 +988,7 @@ trailers. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Transformers](https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip)
-| Nyaa | 2026.12.5-6bc917c | Allows Project: Pack Rat mechs to transform between
+| Nyaa | 2026.12.7-9289af1 | Allows Project: Pack Rat mechs to transform between
 rideable and autonomous modes. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
@@ -1381,4 +1381,4 @@ more. Machine translated from Japanese. | |
 ![Icon](https://raw.githubusercontent.com/NobleJake/ProjectPackRat/8682733b32eda1b463e9ea58245aaae68cd1a733/ProjectSquirrel/icon.png)
 |
 [프로젝트: 다람쥐](https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip)
-| NakedJake | 2026.12.5-6bc917c | 하이테크 모드. |
+| NakedJake | 2026.12.7-9289af1 | 하이테크 모드. |

@@ -2475,14 +2475,14 @@
     ],
     "license": "AGPL-3.0-or-later",
     "homepage": "https://github.com/WishDuck/Cataclysm-BN-Mods/tree/master/FilthyClothing",
-    "version": "13.0.11",
+    "version": "13.1.0",
     "dependencies": {
       "bn": ">=0.12.0"
     },
     "source": {
       "type": "github_archive",
-      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.0.11.zip",
-      "commit_sha": "91bcb177e232afd8eac2d6a1c906f9c44fe373af",
+      "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.0.zip",
+      "commit_sha": "ccab7b548752202fd38a32864a6913c940b9374b",
       "extract_path": "FilthyClothing"
     },
     "uses_lua": true,
@@ -2493,7 +2493,7 @@
       "regex": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
       "url": "https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/$version.zip"
     },
-    "last_updated": "2026-11-27T07:53:32.046Z"
+    "last_updated": "2026-12-07T07:36:37.249Z"
   },
   {
     "schema_version": "1.0",
@@ -7216,7 +7216,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/transformers_beta2.2",
-    "version": "2026.12.5-6bc917c",
+    "version": "2026.12.7-9289af1",
     "dependencies": {
       "bn": ">=0.9.1",
       "jake_s_squirrel_mod": "*"
@@ -7224,7 +7224,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-      "commit_sha": "6bc917c6114b6f5e144fa9ce1dc623d7fff6e159",
+      "commit_sha": "9289af101dcbadd1eb29fbdec4427255cb4c23e3",
       "extract_path": "ProjectPackRat-main/transformers_beta2.2"
     },
     "categories": [
@@ -7238,7 +7238,7 @@
       "branch": "main"
     },
     "parent": "jake_s_squirrel_mod",
-    "last_updated": "2026-12-05T07:13:08.246Z"
+    "last_updated": "2026-12-07T07:36:54.718Z"
   },
   {
     "schema_version": "1.0",
@@ -9882,14 +9882,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/ProjectSquirrel",
-    "version": "2026.12.5-6bc917c",
+    "version": "2026.12.7-9289af1",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-      "commit_sha": "6bc917c6114b6f5e144fa9ce1dc623d7fff6e159",
+      "commit_sha": "9289af101dcbadd1eb29fbdec4427255cb4c23e3",
       "extract_path": "ProjectPackRat-main/ProjectSquirrel"
     },
     "categories": [
@@ -9902,6 +9902,6 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-05T07:13:09.358Z"
+    "last_updated": "2026-12-07T07:36:56.002Z"
   }
 ]

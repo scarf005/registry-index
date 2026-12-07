@@ -6,7 +6,7 @@ author:
   - NakedJake
 license: ALL-RIGHTS-RESERVED
 homepage: "https://github.com/NobleJake/ProjectPackRat/tree/main/ProjectSquirrel"
-version: 2026.12.5-6bc917c
+version: 2026.12.7-9289af1
 previous_releases:
   - version: 0.0.0
     source:
@@ -35,12 +35,19 @@ previous_releases:
       commit_sha: ca63832cbfd6842519a4ec940a896eccd54b6dba
       extract_path: ProjectPackRat-main/ProjectSquirrel
     released_at: "2026-11-29T06:55:38.060Z"
+  - version: 2026.12.5-6bc917c
+    source:
+      type: github_archive
+      url: "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip"
+      commit_sha: 6bc917c6114b6f5e144fa9ce1dc623d7fff6e159
+      extract_path: ProjectPackRat-main/ProjectSquirrel
+    released_at: "2026-12-05T07:13:09.358Z"
 dependencies:
   bn: ">=0.9.1"
 source:
   type: github_archive
   url: "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip"
-  commit_sha: 6bc917c6114b6f5e144fa9ce1dc623d7fff6e159
+  commit_sha: 9289af101dcbadd1eb29fbdec4427255cb4c23e3
   extract_path: ProjectPackRat-main/ProjectSquirrel
 categories:
   - content
@@ -52,4 +59,4 @@ uses_lua: false
 autoupdate:
   type: commit
   branch: main
-last_updated: "2026-12-05T07:13:09.358Z"
+last_updated: "2026-12-07T07:36:56.002Z"
