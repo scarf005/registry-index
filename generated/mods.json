@@ -3554,14 +3554,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/chaosvolt/MST_Extra_Mod/tree/master/MST_Extra_BN",
-    "version": "2026.11.14-5f9dbfe",
+    "version": "2026.12.9-540c3b3",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/chaosvolt/MST_Extra_Mod/archive/refs/heads/master.zip",
-      "commit_sha": "5f9dbfef550d5c140865ce5f6a32c40eb34c07ca",
+      "commit_sha": "540c3b37076dc206b11c5eac817204c12d722a0b",
       "extract_path": "MST_Extra_BN"
     },
     "categories": [
@@ -3573,7 +3573,7 @@
       "type": "commit",
       "branch": "master"
     },
-    "last_updated": "2026-11-14T05:55:52.493Z"
+    "last_updated": "2026-12-09T10:52:06.342Z"
   },
   {
     "schema_version": "1.0",
