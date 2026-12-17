@@ -2905,14 +2905,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/yay855/Hope-in-the-Dark/tree/main/Hope-in-the-dark",
-    "version": "2026.10.2-7fb0653",
+    "version": "2026.12.17-814d50c",
     "dependencies": {
       "magicalnights": "*"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/yay855/Hope-in-the-Dark/archive/refs/heads/main.zip",
-      "commit_sha": "7fb0653d543f0d3e753dd545a4260f77ec403b65",
+      "commit_sha": "814d50ca521003b1f06a9bb146ef9a83b7ed66f4",
       "extract_path": "Hope-in-the-dark"
     },
     "categories": [
@@ -2924,7 +2924,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-10-02T03:33:42.845Z"
+    "last_updated": "2026-12-17T05:29:45.499Z"
   },
   {
     "schema_version": "1.0",
@@ -3329,14 +3329,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Lones Atomic additions",
-    "version": "2026.11.16-410f709",
+    "version": "2026.12.17-5491448",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-      "commit_sha": "410f709c90f7f37841b55216a2b53d124e72627f",
+      "commit_sha": "54914485ba45e95f59855b5e563783c16e46fd05",
       "extract_path": "Lones Atomic additions"
     },
     "categories": [
@@ -3348,7 +3348,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-11-16T05:57:06.455Z"
+    "last_updated": "2026-12-17T05:29:39.808Z"
   },
   {
     "schema_version": "1.0",
@@ -3361,7 +3361,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.4-133bef0",
+    "version": "2026.12.17-5dfb096",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3370,7 +3370,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "133bef0cc79f6ca98b9783970de1feeec1f12947"
+      "commit_sha": "5dfb09659f4a04859f1410c4b3d7e5dd66099849"
     },
     "categories": [
       "content"
@@ -3381,7 +3381,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-04T00:46:48.800Z"
+    "last_updated": "2026-12-17T05:29:29.968Z"
   },
   {
     "schema_version": "1.0",
@@ -3394,7 +3394,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Cata++ patch mod",
-    "version": "2026.11.16-410f709",
+    "version": "2026.12.17-5491448",
     "dependencies": {
       "bn": ">=0.9.1",
       "cata++": "*"
@@ -3402,7 +3402,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-      "commit_sha": "410f709c90f7f37841b55216a2b53d124e72627f",
+      "commit_sha": "54914485ba45e95f59855b5e563783c16e46fd05",
       "extract_path": "Cata++ patch mod"
     },
     "categories": [
@@ -3414,7 +3414,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-11-16T05:57:11.342Z"
+    "last_updated": "2026-12-17T05:29:42.748Z"
   },
   {
     "schema_version": "1.0",

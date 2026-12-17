@@ -310,7 +310,7 @@ fungal fa | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Hope against the Dark](https://github.com/yay855/Hope-in-the-Dark/archive/refs/heads/main.zip)
-| 10taiSenshi,ChorusSystem | 2026.10.2-7fb0653 | Magical Girl Content. Adds
+| 10taiSenshi,ChorusSystem | 2026.12.17-814d50c | Magical Girl Content. Adds
 unique professions with different perks to hopefully cater to trying out a
 different style of play. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
@@ -377,15 +377,15 @@ fancy needs. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Atomic additions](https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip)
-| Thelonestander | 2026.11.16-410f709 | Adds many new atomic gears to BN! | |
+| Thelonestander | 2026.12.17-5491448 | Adds many new atomic gears to BN! | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Augmented Arsenal](https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip)
-| Thelonestander | 2026.12.4-133bef0 | Adds many new atomic gears to BN! | |
+| Thelonestander | 2026.12.17-5dfb096 | Adds many new atomic gears to BN! | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Lones Cata++ patchmod](https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip)
-| Thelonestander | 2026.11.16-410f709 | Patch mod for acs stealth cloak to be
+| Thelonestander | 2026.12.17-5491448 | Patch mod for acs stealth cloak to be
 used for cata++. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
