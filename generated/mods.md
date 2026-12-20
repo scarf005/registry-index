@@ -240,8 +240,8 @@ Stuff from the Core Region, all the wa | |
 roughly half, instead of one-sixth. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
-[Filthy Clothing](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/13.1.1.zip)
-| Wishduck,UNOwenWasMe | 13.1.1 | Filthy clothing restoration mod. | |
+[Filthy Clothing](https://github.com/WishDuck/Cataclysm-BN-Mods/archive/refs/tags/14.0.0.zip)
+| Wishduck,UNOwenWasMe | 14.0.0 | Filthy clothing restoration mod. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [FinalFantasyMod](https://github.com/Baratan-creates/BN-FinalFantasyMod/archive/refs/heads/main.zip)
@@ -452,7 +452,7 @@ obtain metal material. | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
 |
 [Mind Over Matter (BN)](https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/heads/main.zip)
-| Standing-Storm (original),Mike Cantrell (BN port) | 2026.12.19-2d0212d |
+| Standing-Storm (original),Mike Cantrell (BN port) | 2026.12.20-3984fc8 |
 Psionics: nine psychic power paths. A Lua-based port of the Mind Over Matter mod
 from Cataclysm: DDA. Pinned upstream: CDDA master 69df2e4 (2026-07-04). | |
 ![Icon](https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/main/gfx/app_icon/app-icon.svg)
