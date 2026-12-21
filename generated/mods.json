@@ -489,7 +489,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Arcana_Cata++_Patch",
-    "version": "2026.12.6-05ac47f",
+    "version": "2026.12.21-29a585d",
     "yanked": {
       "reason": "Replaced by mod_interactions."
     },
@@ -501,7 +501,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "05ac47ffad2cdb39f05950bd10386a7eaeb23538",
+      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
       "extract_path": "Patchmods/BN_Arcana_Cata++_Patch"
     },
     "categories": [
@@ -514,7 +514,7 @@
       "branch": "master"
     },
     "parent": "arcana",
-    "last_updated": "2026-12-06T06:59:42.180Z"
+    "last_updated": "2026-12-21T05:01:54.765Z"
   },
   {
     "schema_version": "1.0",
@@ -1545,7 +1545,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Cata++_ExoticAmmo_Patch",
-    "version": "2026.12.6-05ac47f",
+    "version": "2026.12.21-29a585d",
     "yanked": {
       "reason": "Replaced by mod_interactions."
     },
@@ -1557,7 +1557,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "05ac47ffad2cdb39f05950bd10386a7eaeb23538",
+      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
       "extract_path": "Patchmods/BN_Cata++_ExoticAmmo_Patch"
     },
     "categories": [
@@ -1570,7 +1570,7 @@
       "branch": "master"
     },
     "parent": "cata",
-    "last_updated": "2026-12-06T06:59:41.720Z"
+    "last_updated": "2026-12-21T05:01:41.714Z"
   },
   {
     "schema_version": "1.0",
@@ -1583,14 +1583,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/nocts_cata_mod_BN",
-    "version": "2026.12.6-05ac47f",
+    "version": "2026.12.21-29a585d",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "05ac47ffad2cdb39f05950bd10386a7eaeb23538",
+      "commit_sha": "29a585d501449a1ba64a89b167bd675de4a8a00d",
       "extract_path": "nocts_cata_mod_BN"
     },
     "categories": [
@@ -1602,7 +1602,7 @@
       "type": "commit",
       "branch": "master"
     },
-    "last_updated": "2026-12-06T06:59:44.852Z"
+    "last_updated": "2026-12-21T05:01:55.451Z"
   },
   {
     "schema_version": "1.0",
@@ -3721,14 +3721,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/chaosvolt/cdda_medieval_mod_reborn/tree/master/Medieval_Mod_Reborn_BN",
-    "version": "2026.11.14-763b175",
+    "version": "2026.12.21-cd3acba",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/chaosvolt/cdda_medieval_mod_reborn/archive/refs/heads/master.zip",
-      "commit_sha": "763b175d2be9d1d21b914712a0fdec342079ab25",
+      "commit_sha": "cd3acba15740d45c7207a3341e112ed5709fb55e",
       "extract_path": "Medieval_Mod_Reborn_BN"
     },
     "categories": [
@@ -3740,7 +3740,7 @@
       "type": "commit",
       "branch": "master"
     },
-    "last_updated": "2026-11-14T05:55:52.078Z"
+    "last_updated": "2026-12-21T05:01:51.424Z"
   },
   {
     "schema_version": "1.0",
@@ -7216,7 +7216,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/transformers_beta2.2",
-    "version": "2026.12.8-128b50d",
+    "version": "2026.12.21-9da3a11",
     "dependencies": {
       "bn": ">=0.9.1",
       "jake_s_squirrel_mod": "*"
@@ -7224,7 +7224,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-      "commit_sha": "128b50df1f557c4c2105cffa32e150ec0f30e352",
+      "commit_sha": "9da3a11fb3622b991509cd721d3ff91d5883c26b",
       "extract_path": "ProjectPackRat-main/transformers_beta2.2"
     },
     "categories": [
@@ -7238,7 +7238,7 @@
       "branch": "main"
     },
     "parent": "jake_s_squirrel_mod",
-    "last_updated": "2026-12-08T10:40:06.594Z"
+    "last_updated": "2026-12-21T05:01:47.858Z"
   },
   {
     "schema_version": "1.0",
@@ -9882,14 +9882,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/NobleJake/ProjectPackRat/tree/main/ProjectSquirrel",
-    "version": "2026.12.8-128b50d",
+    "version": "2026.12.21-9da3a11",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/NobleJake/ProjectPackRat/archive/refs/heads/main.zip",
-      "commit_sha": "128b50df1f557c4c2105cffa32e150ec0f30e352",
+      "commit_sha": "9da3a11fb3622b991509cd721d3ff91d5883c26b",
       "extract_path": "ProjectPackRat-main/ProjectSquirrel"
     },
     "categories": [
@@ -9902,6 +9902,6 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-08T10:40:07.926Z"
+    "last_updated": "2026-12-21T05:01:54.244Z"
   }
 ]
