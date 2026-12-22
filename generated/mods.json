@@ -3329,14 +3329,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Lones Atomic additions",
-    "version": "2026.12.17-5491448",
+    "version": "2026.12.22-e8b7b5f",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-      "commit_sha": "54914485ba45e95f59855b5e563783c16e46fd05",
+      "commit_sha": "e8b7b5f82cc6a674c1ced4a741a524dbe54a3166",
       "extract_path": "Lones Atomic additions"
     },
     "categories": [
@@ -3348,7 +3348,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-17T05:29:39.808Z"
+    "last_updated": "2026-12-22T06:20:50.688Z"
   },
   {
     "schema_version": "1.0",
@@ -3361,7 +3361,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.17-5dfb096",
+    "version": "2026.12.22-ca41b0c",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3370,7 +3370,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "5dfb09659f4a04859f1410c4b3d7e5dd66099849"
+      "commit_sha": "ca41b0c6d408a81a977fb9e2c3c4d5d79e9985aa"
     },
     "categories": [
       "content"
@@ -3381,7 +3381,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-17T05:29:29.968Z"
+    "last_updated": "2026-12-22T06:21:01.293Z"
   },
   {
     "schema_version": "1.0",
@@ -3394,7 +3394,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-atomic-additions/tree/main/Cata++ patch mod",
-    "version": "2026.12.17-5491448",
+    "version": "2026.12.22-e8b7b5f",
     "dependencies": {
       "bn": ">=0.9.1",
       "cata++": "*"
@@ -3402,7 +3402,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-atomic-additions/archive/refs/heads/main.zip",
-      "commit_sha": "54914485ba45e95f59855b5e563783c16e46fd05",
+      "commit_sha": "e8b7b5f82cc6a674c1ced4a741a524dbe54a3166",
       "extract_path": "Cata++ patch mod"
     },
     "categories": [
@@ -3414,7 +3414,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-17T05:29:42.748Z"
+    "last_updated": "2026-12-22T06:21:00.278Z"
   },
   {
     "schema_version": "1.0",
@@ -3822,21 +3822,21 @@
     ],
     "license": "CC-BY-SA-4.0",
     "homepage": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/tree/main/mindovermatter_bn",
-    "version": "2026.12.20-3984fc8",
+    "version": "2026.12.22-b52615f",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/heads/main.zip",
-      "commit_sha": "3984fc80082e4a39b644e81d7e7e05145bb25c3c",
+      "commit_sha": "b52615f944caf6fdabc0586d1913efd6a4832109",
       "extract_path": "Mind-Over-Matter-for-Bright-Nights-main/mindovermatter_bn"
     },
     "autoupdate": {
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-20T04:36:52.885Z"
+    "last_updated": "2026-12-22T06:21:02.782Z"
   },
   {
     "schema_version": "1.0",
