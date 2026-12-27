@@ -3361,7 +3361,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.12.25-5232c5b",
+    "version": "2026.12.27-69a73e4",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3370,7 +3370,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "5232c5b6ae2c7ea316bf5205da0e5b47bf846bf1"
+      "commit_sha": "69a73e46054f95a9b250b31d6e6546fd5b7bcce3"
     },
     "categories": [
       "content"
@@ -3381,7 +3381,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-25T05:33:37.178Z"
+    "last_updated": "2026-12-27T05:18:12.749Z"
   },
   {
     "schema_version": "1.0",
@@ -9719,7 +9719,7 @@
     ],
     "license": "CC-BY-SA-4.0",
     "homepage": "https://github.com/thhoney08/ZombieHighMod/tree/main/Zhigh_mod",
-    "version": "2026.11.21-dd30843",
+    "version": "2026.12.27-b56dac8",
     "dependencies": {
       "bn": ">=0.9.1",
       "exotic_ammo": "*"
@@ -9727,7 +9727,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thhoney08/ZombieHighMod/archive/refs/heads/main.zip",
-      "commit_sha": "dd308435c862ea231044ab9f9884d35c9c1fc1da",
+      "commit_sha": "b56dac82cb7c6110481fc1091c841382b25e793b",
       "extract_path": "ZombieHighMod-main/Zhigh_mod"
     },
     "tags": [],
@@ -9738,7 +9738,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-11-21T06:45:16.187Z"
+    "last_updated": "2026-12-27T05:18:11.691Z"
   },
   {
     "schema_version": "1.0",
