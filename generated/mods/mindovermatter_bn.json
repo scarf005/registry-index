@@ -10,7 +10,7 @@
   ],
   "license": "CC-BY-SA-4.0",
   "homepage": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/tree/main/mindovermatter_bn",
-  "version": "2026.12.29-db04d1e",
+  "version": "2026.12.31-d7d90ad",
   "previous_releases": [
     {
       "version": "2026.9.26-28682f2",
@@ -201,6 +201,16 @@
         "extract_path": "Mind-Over-Matter-for-Bright-Nights-main/mindovermatter_bn"
       },
       "released_at": "2026-12-23T05:41:08.826Z"
+    },
+    {
+      "version": "2026.12.29-db04d1e",
+      "source": {
+        "type": "github_archive",
+        "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/heads/main.zip",
+        "commit_sha": "db04d1e4aa2deb29089ebf9794b75e75dba9918a",
+        "extract_path": "Mind-Over-Matter-for-Bright-Nights-main/mindovermatter_bn"
+      },
+      "released_at": "2026-12-29T06:48:10.043Z"
     }
   ],
   "dependencies": {
@@ -209,12 +219,12 @@
   "source": {
     "type": "github_archive",
     "url": "https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/heads/main.zip",
-    "commit_sha": "db04d1e4aa2deb29089ebf9794b75e75dba9918a",
+    "commit_sha": "d7d90ade7a928ebb6fed34986b46f4c2a665dd46",
     "extract_path": "Mind-Over-Matter-for-Bright-Nights-main/mindovermatter_bn"
   },
   "autoupdate": {
     "type": "commit",
     "branch": "main"
   },
-  "last_updated": "2026-12-29T06:48:10.043Z"
+  "last_updated": "2026-12-31T05:53:44.721Z"
 }
