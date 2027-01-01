@@ -13,7 +13,7 @@ author:
 license: CC-BY-SA-4.0
 homepage: >-
   https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/tree/main/mindovermatter_bn
-version: 2026.12.31-d7d90ad
+version: 2027.1.1-74d4210
 previous_releases:
   - version: 2026.9.26-28682f2
     source:
@@ -175,15 +175,23 @@ previous_releases:
       commit_sha: db04d1e4aa2deb29089ebf9794b75e75dba9918a
       extract_path: Mind-Over-Matter-for-Bright-Nights-main/mindovermatter_bn
     released_at: "2026-12-29T06:48:10.043Z"
+  - version: 2026.12.31-d7d90ad
+    source:
+      type: github_archive
+      url: >-
+        https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/heads/main.zip
+      commit_sha: d7d90ade7a928ebb6fed34986b46f4c2a665dd46
+      extract_path: Mind-Over-Matter-for-Bright-Nights-main/mindovermatter_bn
+    released_at: "2026-12-31T05:53:44.721Z"
 dependencies:
   bn: ">=0.9.1"
 source:
   type: github_archive
   url: >-
     https://github.com/MSCantrell/Mind-Over-Matter-for-Bright-Nights/archive/refs/heads/main.zip
-  commit_sha: d7d90ade7a928ebb6fed34986b46f4c2a665dd46
+  commit_sha: 74d4210e1f3ff11857e6adecfeeca11e4d43bbac
   extract_path: Mind-Over-Matter-for-Bright-Nights-main/mindovermatter_bn
 autoupdate:
   type: commit
   branch: main
-last_updated: "2026-12-31T05:53:44.721Z"
+last_updated: "2027-01-01T06:18:57.131Z"
